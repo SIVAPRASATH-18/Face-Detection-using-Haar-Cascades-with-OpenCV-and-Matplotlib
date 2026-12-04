@@ -134,7 +134,7 @@ weights_file = 'mobilenet_iter_73000.caffemodel'
 
 # If model files NOT found → skip safely
 if not os.path.exists(config_file) or not os.path.exists(weights_file):
-   print("⚠️ Model files not found → Skipping Object Detection part")
+   print(" Model files not found → Skipping Object Detection part")
 else:
    net = cv2.dnn.readNetFromCaffe(config_file, weights_file)
 
@@ -178,6 +178,14 @@ else:
    plt.show()
 ```
 # Output:
+
+<img width="543" height="467" alt="image" src="https://github.com/user-attachments/assets/988bb02d-d8a9-4c5f-9090-c8f7375b61d5" />
+
+<img width="577" height="457" alt="image" src="https://github.com/user-attachments/assets/f56abadf-4be5-4dbf-b7ee-c94dc4ce7b4e" />
+
+<img width="535" height="467" alt="image" src="https://github.com/user-attachments/assets/d45d1c6b-2303-4bab-8cb0-18e1cb54296c" />
+
+<img width="567" height="456" alt="image" src="https://github.com/user-attachments/assets/a6efcdf6-6f57-43a8-81dd-1dbc7b82cc88" />
 
 
 # Result:
